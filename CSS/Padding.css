@@ -14,6 +14,11 @@
     padding: 25px;
     margin:5px;
 }
+.left:hover,
+.right:hover{
+    background-color: aqua;
+    font-size: 30px;
+}
 
 .right {
     background-color: rgb(173, 109, 29);
