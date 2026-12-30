@@ -1,0 +1,21 @@
+body {
+    /* background-color: rgb(219,219,219); */
+    background-image: url('../image/img1.webp');
+    background-repeat: no-repeat;
+}
+
+/* Text Color */
+p{
+    color : black;
+}
+
+h1{
+    color:brown;
+    text-transform:lowercase;
+    text-align: center;
+    letter-spacing: 5px; 
+    font-size: 45px;
+    text-shadow: 3px 3px 4px blue;
+    
+}
+
