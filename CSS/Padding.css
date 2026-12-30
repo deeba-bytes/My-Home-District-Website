@@ -1,0 +1,24 @@
+
+
+
+.left, .right{
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 10px 5px 20px 0px;
+    border-style: double;
+
+}
+.left {
+    background: rgb(216, 201, 201);
+    padding: 25px;
+    margin:5px;
+}
+
+.right {
+    background-color: rgb(173, 109, 29);
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-bottom: 5px;
+    padding-top: 15px;
+} 
